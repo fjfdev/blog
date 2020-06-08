@@ -1,2 +1,16 @@
 @charset "utf-8";
-@import "../node_modules/bulma/bulma.sass";
+
+$navbar-background-color: #2b333b;
+$navbar-item-color: white;
+$navbar-item-hover-color: rgb(1, 254, 136);
+$navbar-heigh: 4rem;
+
+// @import '../node_modules/bulma/bulma.sass';
+
+@import '../node_modules/bulma/sass/utilities/_all.sass';
+@import '../node_modules/bulma/sass/base/_all.sass';
+@import '../node_modules/bulma/sass/helpers/_all.sass';
+
+@import '../node_modules/bulma/sass/components/navbar.sass';
+@import '../node_modules/bulma/sass/elements/title.sass';
+@import '../node_modules/bulma/sass/grid/columns.sass';
