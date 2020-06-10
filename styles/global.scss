@@ -1,10 +1,12 @@
 @charset "utf-8";
+@import './variables.scss';
 
-$navbar-background-color: #2b333b;
-$navbar-item-color: white;
-$navbar-item-hover-color: rgb(1, 254, 136);
+$navbar-background-color: $custom-navbar-background;
+$navbar-item-color: $custom-navbar-item-color;
+$navbar-item-hover-color: $custom-primary-color;
+$navbar-item-hover-background-color: transparent;
+
 $navbar-heigh: 4rem;
-
 // @import '../node_modules/bulma/bulma.sass';
 
 @import '../node_modules/bulma/sass/utilities/_all.sass';
@@ -12,5 +14,8 @@ $navbar-heigh: 4rem;
 @import '../node_modules/bulma/sass/helpers/_all.sass';
 
 @import '../node_modules/bulma/sass/components/navbar.sass';
+// @import '../node_modules/bulma/sass/components/card.sass';
 @import '../node_modules/bulma/sass/elements/title.sass';
+@import '../node_modules/bulma/sass/elements/image.sass';
+@import '../node_modules/bulma/sass/elements/content.sass';
 @import '../node_modules/bulma/sass/grid/columns.sass';

@@ -1,7 +1,9 @@
 import Link from 'next/link';
 import { useState } from 'react';
 
-import BurgerButton from './burgerButton';
+import './index.scss';
+
+import BurgerButton from './BurgerButton';
 
 interface State {
   showNavBarClass: string;
@@ -23,13 +25,13 @@ const Header = () => {
     <nav className='navbar is-transparent is-spaced' role='navigation' aria-label='main navigation'>
       <div className='navbar-brand'>
         <Link href='/'>
-          <img className='navbar-item' src='/images/fjfdev.png' width='150' />
+          <img className='navbar-item' src='/images/fjfdev.png' width='160' />
         </Link>
 
-        <BurgerButton onClick={onBurgerClick}></BurgerButton>
+        <BurgerButton onClick={onBurgerClick} activeClassName={state.showNavBarClass}></BurgerButton>
       </div>
 
-      <div id='navbarBasicExample' className={`navbar-menu ${state.showNavBarClass}`}>
+      <div id='navbar-items' className={`navbar-menu ${state.showNavBarClass}`}>
         <div className='navbar-end'>
           <Link href='/'>
             <a className='navbar-item has-text-weight-bold'>Home</a>

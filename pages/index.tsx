@@ -1,18 +1,20 @@
 import Layout from '../components/layout';
+import { getAllPosts } from '../lib/api';
+import PostList from '../components/Post/List';
+import { IPost } from '../components/Post/Post.interface';
 
-export default function Home() {
+export default function Home({ allPosts }) {
   return (
     <Layout>
       <h1 className='title'>Posts</h1>
+      <PostList posts={allPosts}></PostList>
     </Layout>
   );
 }
 
-// export async function getStaticProps() {
-//   const allPostsData = getSortedPostsData();
-//   return {
-//     props: {
-//       allPostsData,
-//     },
-//   };
-// }
+export const getStaticProps = async () => {
+  const allPosts: IPost[] = getAllPosts(['title', 'date', 'slug', 'author', 'coverImage', 'excerpt']);
+  return {
+    props: { allPosts },
+  };
+};
