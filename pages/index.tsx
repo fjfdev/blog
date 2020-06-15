@@ -1,4 +1,4 @@
-import Layout from '../components/layout';
+import Layout from '../components/Layout';
 import { getAllPosts } from '../lib/api';
 import PostList from '../components/Post/List';
 import { IPost } from '../components/Post/Post.interface';
@@ -13,7 +13,7 @@ export default function Home({ allPosts }) {
 }
 
 export const getStaticProps = async () => {
-  const allPosts: IPost[] = getAllPosts(['title', 'date', 'slug', 'author', 'coverImage', 'excerpt']);
+  const allPosts: IPost[] = getAllPosts(['title', 'date', 'slug', 'coverImage', 'excerpt']);
   return {
     props: { allPosts },
   };

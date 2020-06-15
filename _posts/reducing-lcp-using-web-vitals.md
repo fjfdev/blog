@@ -1,6 +1,7 @@
 ---
-title: 'Two Forms of Pre-rendering'
-date: '2020-01-01'
+title: 'Improving web performance by reducing LCP using Web Vitals'
+date: '2020-06-01'
+coverImage: '/images/posts/reducing-lcp-using-web-vitals/web-vitals.png'
 ---
 
 Next.js has two forms of pre-rendering: **Static Generation** and **Server-side Rendering**. The difference is in **when** it generates the HTML for a page.

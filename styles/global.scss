@@ -5,8 +5,11 @@ $navbar-background-color: $custom-navbar-background;
 $navbar-item-color: $custom-navbar-item-color;
 $navbar-item-hover-color: $custom-primary-color;
 $navbar-item-hover-background-color: transparent;
-
 $navbar-heigh: 4rem;
+
+$footer-background-color: $custom-navbar-background;
+$footer-padding: 0.9rem;
+
 // @import '../node_modules/bulma/bulma.sass';
 
 @import '../node_modules/bulma/sass/utilities/_all.sass';
@@ -15,7 +18,11 @@ $navbar-heigh: 4rem;
 
 @import '../node_modules/bulma/sass/components/navbar.sass';
 // @import '../node_modules/bulma/sass/components/card.sass';
+
 @import '../node_modules/bulma/sass/elements/title.sass';
 @import '../node_modules/bulma/sass/elements/image.sass';
 @import '../node_modules/bulma/sass/elements/content.sass';
+
 @import '../node_modules/bulma/sass/grid/columns.sass';
+
+@import '../node_modules/bulma/sass/layout/footer.sass';

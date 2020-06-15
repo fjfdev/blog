@@ -1,6 +1,8 @@
-// import Footer from './footer'
-import Meta from './meta';
-import Header from './Header';
+import Footer from '../Footer';
+import Meta from '../Meta';
+import Header from '../Header';
+
+import './style.scss';
 
 type Props = {
   children: React.ReactNode;
@@ -14,13 +16,11 @@ const Layout = ({ children }: Props) => {
   return (
     <>
       <Meta />
-
+      <Header />
       <main>
-        <Header />
-        <div className={`column mt-5 ${desktopSizes} ${tabletSizes} ${mobileSizes}`}>{children}</div>
+        <div className={`column main-column mt-5 ${desktopSizes} ${tabletSizes} ${mobileSizes}`}>{children}</div>
       </main>
-
-      {/* <Footer /> */}
+      <Footer />
     </>
   );
 };
