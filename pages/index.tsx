@@ -13,7 +13,7 @@ export default function Home({ allPosts }) {
 }
 
 export const getStaticProps = async () => {
-  const allPosts: IPost[] = getAllPosts(['title', 'date', 'slug', 'coverImage', 'excerpt']);
+  const allPosts: IPost[] = getAllPosts(['title', 'date', 'slug', 'coverImage', 'excerpt', 'content']);
   return {
     props: { allPosts },
   };

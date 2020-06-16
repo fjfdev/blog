@@ -1,7 +1,12 @@
 import Head from 'next/head';
+import { ReactNode } from 'react';
 
-const Meta = () => {
-  return <Head></Head>;
+type Props = {
+  children?: ReactNode;
+};
+
+const Meta: React.FC<Props> = ({ children }) => {
+  return <Head>{children}</Head>;
 };
 
 export default Meta;

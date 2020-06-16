@@ -1,0 +1,8 @@
+@import '../../../../styles/variables.scss';
+
+.title {
+  &:hover {
+    color: $custom-link-hover-color;
+    text-decoration: underline;
+  }
+}

@@ -1,4 +1,4 @@
-import PostTitle from './Title';
+import PostTitle from '../Title';
 import './header.scss';
 
 interface Props {

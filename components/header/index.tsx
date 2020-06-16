@@ -25,8 +25,8 @@ const Header = () => {
     <nav className='navbar is-transparent is-spaced' role='navigation' aria-label='main navigation'>
       <div className='navbar-brand'>
         <Link href='/'>
-          {/* <img className='navbar-item' src='/images/fjfdev.png' width='160' /> */}
-          <a>LOGO</a>
+          <img className='navbar-item' src='/images/fjfdev.png' width='160' />
+          {/* <a>LOGO</a> */}
         </Link>
 
         <BurgerButton onClick={onBurgerClick} activeClassName={state.showNavBarClass}></BurgerButton>
@@ -37,7 +37,7 @@ const Header = () => {
           <Link href='/'>
             <a className='navbar-item has-text-weight-bold'>Home</a>
           </Link>
-          <Link href='about'>
+          <Link href='/about'>
             <a className='navbar-item has-text-weight-bold'>About</a>
           </Link>
         </div>

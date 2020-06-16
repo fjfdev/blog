@@ -1,2 +1,12 @@
+@import '../../styles/variables.scss';
+
 footer {
+  svg {
+    fill: $custom-footer-color;
+    vertical-align: text-bottom;
+
+    &:hover {
+      fill: $custom-primary-color;
+    }
+  }
 }

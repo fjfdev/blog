@@ -1,11 +1,11 @@
 import Head from 'next/head';
+import { GetStaticPaths, GetStaticProps } from 'next';
 
 import { getAllPosts, getPostBySlug } from '../../lib/api';
 import markdownToHtml from '../../lib/markdownToHtml';
 
 import Layout from '../../components/Layout';
-
-import PostHeader from '../../components/Post/Header';
+import Post from '../../components/Post/Page';
 
 type Params = {
   params: {
@@ -13,25 +13,21 @@ type Params = {
   };
 };
 
-const Post = ({ postData }) => {
+const PostPage = ({ postData }) => {
   return (
     <Layout>
       <Head>
         <title>{postData.title}</title>
       </Head>
-      <article>
-        <PostHeader title={postData.title} date={postData.title} image={postData.coverImage} />
-        <div>{postData.date}</div>
-        <div dangerouslySetInnerHTML={{ __html: postData.content }} />
-      </article>
+      <Post postData={postData}></Post>
     </Layout>
   );
 };
 
-export default Post;
+export default PostPage;
 
-export async function getStaticProps({ params }: Params) {
-  const post = getPostBySlug(params.slug, ['title', 'date', 'slug', 'author', 'content', 'ogImage', 'coverImage']);
+export const getStaticProps: GetStaticProps = async ({ params }: Params) => {
+  const post = getPostBySlug(params.slug, ['title', 'date', 'slug', 'content', 'coverImage']);
   const content = await markdownToHtml(post.content || '');
 
   return {
@@ -42,17 +38,18 @@ export async function getStaticProps({ params }: Params) {
       },
     },
   };
-}
+};
 
-export async function getStaticPaths() {
+export const getStaticPaths: GetStaticPaths = async () => {
   const posts = getAllPosts(['slug']);
-  const paths = posts.map((posts) => ({
+  const paths = posts.map((post) => ({
     params: {
-      slug: posts.slug,
+      slug: post.slug,
     },
   }));
+
   return {
     paths,
     fallback: false,
   };
-}
+};
