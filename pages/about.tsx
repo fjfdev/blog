@@ -1,10 +1,10 @@
-import Layout from '../components/Layout';
+import { MainLayout } from '../components/Layout';
 
 const About = () => {
   return (
-    <Layout>
+    <MainLayout>
       <h1 className='title'>About</h1>
-    </Layout>
+    </MainLayout>
   );
 };
 

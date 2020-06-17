@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 
-import './style.scss';
+import './Header.module.scss';
 
 import BurgerButton from './BurgerButton';
 
@@ -13,7 +13,7 @@ const initialState = {
   showNavBarClass: '',
 };
 
-const Header = () => {
+export const Header = () => {
   const [state, setState] = useState<State>(initialState);
 
   const onBurgerClick = () => {
@@ -25,7 +25,7 @@ const Header = () => {
     <nav className='navbar is-transparent is-spaced' role='navigation' aria-label='main navigation'>
       <div className='navbar-brand'>
         <Link href='/'>
-          <img className='navbar-item' src='/images/fjfdev.png' width='160' />
+          <img className='navbar-item' alt='fjfdev-logo' src='/images/fjfdev.png' width='160' />
           {/* <a>LOGO</a> */}
         </Link>
 
@@ -45,5 +45,3 @@ const Header = () => {
     </nav>
   );
 };
-
-export default Header;

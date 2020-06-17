@@ -1,11 +1,11 @@
-import Head from 'next/head';
 import { GetStaticPaths, GetStaticProps } from 'next';
 
 import { getAllPosts, getPostBySlug } from '../../lib/api';
 import markdownToHtml from '../../lib/markdownToHtml';
 
-import Layout from '../../components/Layout';
+import { MainLayout } from '../../components/Layout';
 import Post from '../../components/Post/Page';
+import Head from 'next/document';
 
 type Params = {
   params: {
@@ -15,12 +15,12 @@ type Params = {
 
 const PostPage = ({ postData }) => {
   return (
-    <Layout>
+    <MainLayout>
       <Head>
         <title>{postData.title}</title>
       </Head>
       <Post postData={postData}></Post>
-    </Layout>
+    </MainLayout>
   );
 };
 

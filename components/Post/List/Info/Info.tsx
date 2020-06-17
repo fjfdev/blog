@@ -3,20 +3,20 @@ import { IPost } from '../../Post.interface';
 import DateFormater from '../../../DateFormater';
 import MinuteCounter from '../../../MinuteCounter';
 
-import './style.scss';
+import styles from './Info.module.scss';
 
 type Props = {
   post: IPost;
 };
 
-const ListBody: React.FC<Props> = ({ post }) => {
+export const Info: React.FC<Props> = ({ post }) => {
   const { slug, date, content, title } = post;
 
   return (
     <>
       <Link href='/posts/[slug]' as={`/posts/${slug}`}>
         <a>
-          <h5 className='title is-5 mt-3 mb-2'>{title}</h5>
+          <h5 className={`title is-5 mt-3 mb-2 ${styles.title}`}>{title}</h5>
         </a>
       </Link>
       <p className='subtitle is-7'>
@@ -25,5 +25,3 @@ const ListBody: React.FC<Props> = ({ post }) => {
     </>
   );
 };
-
-export default ListBody;
