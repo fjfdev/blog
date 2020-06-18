@@ -2,11 +2,11 @@
 
 .footer {
   svg {
-    fill: $custom-footer-color;
+    fill: $custom-footer-link-color;
     vertical-align: text-bottom;
 
     &:hover {
-      fill: $custom-primary-color;
+      fill: $custom-footer-color;
     }
   }
 }

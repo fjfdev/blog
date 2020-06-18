@@ -1,5 +1,9 @@
 @import '../../../../styles/variables.scss';
 
+.infoContainer {
+  background-color: white;
+}
+
 .title {
   &:hover {
     color: $custom-link-hover-color;

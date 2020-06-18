@@ -1,11 +1,11 @@
 import { GetStaticPaths, GetStaticProps } from 'next';
+import Head from 'next/head';
 
 import { getAllPosts, getPostBySlug } from '../../lib/api';
 import markdownToHtml from '../../lib/markdownToHtml';
 
 import { MainLayout } from '../../components/Layout';
-import Post from '../../components/Post/Page';
-import Head from 'next/document';
+import Post from '../../components/Post/Post';
 
 type Params = {
   params: {

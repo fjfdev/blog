@@ -1,6 +1,8 @@
 @charset "utf-8";
 @import './variables.scss';
 
+$body-background-color: $custom-body-background;
+
 $navbar-background-color: $custom-navbar-background;
 $navbar-item-color: $custom-navbar-item-color;
 $navbar-item-hover-color: $custom-primary-color;
@@ -10,6 +12,8 @@ $navbar-heigh: 4rem;
 $footer-color: $custom-footer-color;
 $footer-background-color: $custom-footer-background;
 $footer-padding: 0.9rem;
+
+$column-gap: 1rem;
 
 // @import '../node_modules/bulma/bulma.sass';
 

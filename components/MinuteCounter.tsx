@@ -10,7 +10,7 @@ type Props = {
 };
 
 const MinuteCounter: React.FC<Props> = ({ textContent }) => {
-  return <span>&#x23f3; {getMinutes(textContent)} min read</span>;
+  return <>{getMinutes(textContent)} min read</>;
 };
 
 export default MinuteCounter;

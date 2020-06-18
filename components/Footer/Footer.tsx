@@ -1,4 +1,4 @@
-import './Footer.module.scss';
+import styles from './Footer.module.scss';
 
 const linkedInIcon = (
   <svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24'>
@@ -8,7 +8,7 @@ const linkedInIcon = (
 
 export const Footer = () => {
   return (
-    <footer className='footer'>
+    <footer className={`footer ${styles.footer}`}>
       <div className='content'>
         <p>
           &#x00a9; 2020 — fjfdev

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { useState } from 'react';
 
-import './Header.module.scss';
+import styles from './Header.module.scss';
 
 import BurgerButton from './BurgerButton';
 
@@ -22,10 +22,12 @@ export const Header = () => {
   };
 
   return (
-    <nav className='navbar is-transparent is-spaced' role='navigation' aria-label='main navigation'>
+    <nav className={`navbar is-transparent is-spaced ${styles.navbar}`} role='navigation' aria-label='main navigation'>
       <div className='navbar-brand'>
         <Link href='/'>
-          <img className='navbar-item' alt='fjfdev-logo' src='/images/fjfdev.png' width='160' />
+          <a>
+            <img className='navbar-item' alt='fjfdev-logo' src='/images/fjfdev.png' width='160' />
+          </a>
           {/* <a>LOGO</a> */}
         </Link>
 

@@ -1,7 +1,8 @@
+import Link from 'next/link';
 import { IPost } from '../Post.interface';
-import { Image } from './Image/Image';
-import { Info } from './Info/Info';
 
+import { Image } from './Image';
+import { Info } from './Info';
 import { Container } from './Container';
 
 interface IPostList {
@@ -12,10 +13,14 @@ export const List: React.FC<IPostList> = ({ posts }) => {
   return (
     <div className='columns is-multiline'>
       {posts.map((post) => (
-        <Container key={post.slug}>
-          <Image post={post} />
-          <Info post={post} />
-        </Container>
+        <Link href='/posts/[slug]' as={`/posts/${post.slug}`} key={post.slug}>
+          <a className={`column`}>
+            <Container>
+              <Image coverImage={post.coverImage} title={post.title} />
+              <Info slug={post.slug} date={post.date} content={post.content} title={post.title} />
+            </Container>
+          </a>
+        </Link>
       ))}
     </div>
   );

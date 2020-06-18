@@ -1,5 +1,5 @@
-import { IPost } from '../Post.interface';
-import PostHeader from './Header';
+import { IPost } from './Post.interface';
+import Header from './Header';
 
 type Props = {
   postData: IPost;
@@ -9,7 +9,7 @@ const Post: React.FC<Props> = ({ postData }) => {
   const { title, content, coverImage, date } = postData;
   return (
     <article>
-      <PostHeader title={title} date={title} image={coverImage} />
+      <Header title={title} date={date} image={coverImage} content={content} />
       <div>{date}</div>
       <div dangerouslySetInnerHTML={{ __html: content }} />
     </article>
