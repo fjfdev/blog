@@ -5,7 +5,7 @@ type Props = {
 
 export const Image: React.FC<Props> = ({ coverImage, title }) => {
   return (
-    <figure className={`image is-3by2`}>
+    <figure className={`image is-16by9`}>
       <img src={coverImage ? coverImage : 'https://bulma.io/images/placeholders/1280x960.png'} alt={title} />
     </figure>
   );

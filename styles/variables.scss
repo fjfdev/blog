@@ -5,9 +5,9 @@ $custom-primary-color: rgb(1, 254, 136);
 $custom-navbar-background: #2b333b;
 $custom-navbar-item-color: white;
 
-$custom-footer-link-color: rgb(0, 206, 110);
+$custom-footer-link-color: $custom-navbar-background;
+$custom-footer-link-hover-color: rgb(0, 206, 110);
 $custom-footer-color: $custom-navbar-background;
-$custom-footer-background: #fbfbfd;
-$custom-footer-border-color: rgba(43, 51, 59, 0.25);
+$custom-footer-background: transparent;
 
 $custom-link-hover-color: rgb(0, 206, 110);

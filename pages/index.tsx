@@ -13,7 +13,7 @@ export default function Home({ allPosts }) {
         <title>&#x1F4BB; fjfdev - Software engineer | Tech blog</title>
       </Head>
       <MainLayout>
-        <h1 className='title'>Posts</h1>
+        <h1 className='title'>Posts 📝</h1>
         <List posts={allPosts}></List>
       </MainLayout>
     </>

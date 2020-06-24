@@ -1,5 +1,10 @@
+import { useEffect } from 'react';
+import Prism from 'prismjs';
+
 import { IPost } from './Post.interface';
 import Header from './Header';
+
+import styles from './Post.module.scss';
 
 type Props = {
   postData: IPost;
@@ -7,11 +12,15 @@ type Props = {
 
 const Post: React.FC<Props> = ({ postData }) => {
   const { title, content, coverImage, date } = postData;
+
+  useEffect(() => {
+    Prism.highlightAll();
+  }, []);
+
   return (
-    <article>
+    <article className={`postArticle ${styles.postArticle}`}>
       <Header title={title} date={date} image={coverImage} content={content} />
-      <div>{date}</div>
-      <div dangerouslySetInnerHTML={{ __html: content }} />
+      <div className={`content`} dangerouslySetInnerHTML={{ __html: content }} />
     </article>
   );
 };

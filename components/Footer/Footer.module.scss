@@ -3,10 +3,13 @@
 .footer {
   svg {
     fill: $custom-footer-link-color;
-    vertical-align: text-bottom;
+    position: relative;
 
     &:hover {
-      fill: $custom-footer-color;
+      fill: $custom-footer-link-hover-color;
     }
+  }
+  svg.envelope {
+    top: 1px;
   }
 }

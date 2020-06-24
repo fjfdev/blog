@@ -1,0 +1,10 @@
+@import '../../../styles/variables.scss';
+
+.column:hover {
+  cursor: pointer;
+
+  h4 {
+    color: rgb(0, 206, 110);
+    text-decoration: underline;
+  }
+}

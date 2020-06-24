@@ -15,7 +15,7 @@ type Params = {
 
 const PostPage = ({ postData }) => {
   return (
-    <MainLayout>
+    <MainLayout hasPost={true}>
       <Head>
         <title>{postData.title}</title>
       </Head>
