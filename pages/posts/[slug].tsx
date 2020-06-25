@@ -4,7 +4,7 @@ import Head from 'next/head';
 import { getAllPosts, getPostBySlug } from '../../lib/api';
 import markdownToHtml from '../../lib/markdownToHtml';
 
-import { MainLayout } from '../../components/Layout';
+import { PostLayout } from '../../components/Layout';
 import Post from '../../components/Post/Post';
 
 type Params = {
@@ -15,12 +15,12 @@ type Params = {
 
 const PostPage = ({ postData }) => {
   return (
-    <MainLayout hasPost={true}>
+    <PostLayout>
       <Head>
         <title>{postData.title}</title>
       </Head>
       <Post postData={postData}></Post>
-    </MainLayout>
+    </PostLayout>
   );
 };
 

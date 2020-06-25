@@ -24,11 +24,42 @@ This is a metric that was recently introduced by Google in [Web Vitals](https://
 
 So, the time needed for rendering the biggest element on your website.
 
-Next step here was to identify what was the element that was causing this big loading time. I found it quickly in the report:
+This meaure is applied to the following items:
+
+- `<img>` elements
+- `<image>` elements inside an `<svg>` element
+- `<video>` elements
+- Loading images using `url()` function within _background-image_ property.
+- Block-level elements containing text nodes or other inline-level text elements children.
+
+However, this list could be update in future iterations.
+
+### Improving LCP
+
+After having a look at the common causes of a poor LCP:
+
+- Slow server response times
+- Render-blocking JavaScript and CSS
+- Slow resource load times
+- Client-side rendering
+
+And checking the report for the LCP in my project:
 
 ![image](/images/posts/reducing-lcp-using-web-vitals/lcp-element.png)
 
-```javascript
-let i = 0;
-const a => (c: string, d: any) => return x;
-```
+It was clear to me that my problem was related to a _slow resource load times_ and thanks to the lighthouse report, I knew exactly the point for taking action in order to improve the metrics.
+
+### Image optimization
+
+There are different ways for optimize your images in order to gain performance. In my case, I just needed to focus on two actions:
+
+- Image compression
+- Using of `srcset` attribute
+
+#### Image compression
+
+As you probably guess, this is about to reduce image size. Sometimes we use third party images, and don't take care about sizes, but I would say that size of images is usually larger than we need.
+
+There are plenty of tools for that porpuse, in my case I used [imagemin](https://www.npmjs.com/package/imagemin), in its cli version [imagemin-cli](https://www.npmjs.com/package/imagemin-cli)
+
+It is super easy to use and it allowed me to reduce image sizing without a remarkable losing of quality.

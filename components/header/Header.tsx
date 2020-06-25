@@ -28,7 +28,6 @@ export const Header = () => {
           <a>
             <img className='navbar-item' alt='fjfdev-logo' src='/images/fjfdev.png' width='160' />
           </a>
-          {/* <a>LOGO</a> */}
         </Link>
 
         <BurgerButton onClick={onBurgerClick} activeClassName={state.showNavBarClass}></BurgerButton>
