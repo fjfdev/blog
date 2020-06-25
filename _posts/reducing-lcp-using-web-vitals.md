@@ -63,3 +63,5 @@ As you probably guess, this is about to reduce image size. Sometimes we use thir
 There are plenty of tools for that porpuse, in my case I used [imagemin](https://www.npmjs.com/package/imagemin), in its cli version [imagemin-cli](https://www.npmjs.com/package/imagemin-cli)
 
 It is super easy to use and it allowed me to reduce image sizing without a remarkable losing of quality.
+
+#### `srcset` attribute
