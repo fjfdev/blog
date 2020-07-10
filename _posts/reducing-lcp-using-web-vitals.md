@@ -58,10 +58,32 @@ There are different ways for optimize your images in order to gain performance. 
 
 #### Image compression
 
-As you probably guess, this is about to reduce image size. Sometimes we use third party images, and don't take care about sizes, but I would say that size of images is usually larger than we need.
+As you probably guess, this is about to reduce image size. Sometimes we use third party images, and don't take care about sizes, however I would say that the size of images is usually larger than we need.
 
 There are plenty of tools for that porpuse, in my case I used [imagemin](https://www.npmjs.com/package/imagemin), in its cli version [imagemin-cli](https://www.npmjs.com/package/imagemin-cli)
 
 It is super easy to use and it allowed me to reduce image sizing without a remarkable losing of quality.
 
 #### `srcset` attribute
+
+Here it comes a key concept which could be crutial for reducing LCP.
+
+`srcset` attribute will help us by using responsive images. We can set which images we want to display according to the current display resolution.
+
+We achieve this by using both `srcset` and `sizes`:
+
+With `srcset` we are defining which are the images (and its width) that are going to be displayed.
+
+Using `sizes` we set the media conditions that will trigger an image change based con conditons defined previously on `srcset`.
+
+So, if we define our image in the following way:
+
+```html
+<img srcset="fjfdev-480w.jpg 480w, fjfdev-800w.jpg 800w" sizes="(max-width: 600px) 480px, 800px" src="fjfdev-800w.jpg" alt="fjfdev testing image" />
+```
+
+It means that:
+
+- We have an default image _fjfedev-800w.jpg_.
+- The browser can choose between _fjfedev-800w.jpg_ and _fjfedev-480w.jpg_ according to the conditions we have in **sizes**.
+- When _(max-width: 600px)_ is triggered, we tell the browser that the best image width to chose is 480px, if not, we tell the browser that **800px** will be the better option.
