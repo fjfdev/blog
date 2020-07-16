@@ -1,6 +1,6 @@
 ---
 title: '4 ways to optimize your images for improving web performance'
-date: '2020-07-20'
+date: '2020-07-1'
 coverImage: '/images/posts/optimize-images-performance/images-performance.png'
 ---
 
