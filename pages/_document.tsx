@@ -15,6 +15,11 @@ export default class MyDocument extends Document {
               gtag('config', 'UA-172950071-1');`,
             }}
           ></script>
+          <meta
+            name='description'
+            content='Tech blog. Here you can find useful articles about software engineering, specially focused on web development.'
+          ></meta>
+          <meta name='robots' content='index, follow'></meta>
         </Head>
         <body>
           <Main />
