@@ -8,15 +8,18 @@ type Props = {
 };
 
 export const PostLayout = ({ children }: Props) => {
+  const wideScreenSizes = '';
   const desktopSizes = 'is-6-desktop is-offset-3-desktop';
-  const tabletSizes = 'is-8-tablet is-offset-2-tablet';
-  const mobileSizes = 'is-10-mobile is-offset-1-mobile';
+  const tabletSizes = 'is-10-tablet is-offset-1-tablet';
+  const mobileSizes = 'is-12-mobile';
 
   return (
     <>
       <Header />
       <div className={`has-background-white`}>
-        <main className={`column postColumn py-6 ${styles.postColumn} ${desktopSizes} ${tabletSizes} ${mobileSizes}`}>{children}</main>
+        <main className={`column postColumn py-6 ${styles.postColumn} ${desktopSizes} ${tabletSizes} ${mobileSizes} ${wideScreenSizes}`}>
+          {children}
+        </main>
       </div>
 
       <Footer />

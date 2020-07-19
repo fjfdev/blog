@@ -20,7 +20,7 @@ const Post: React.FC<Props> = ({ postData }) => {
   return (
     <article className={`postArticle ${styles.postArticle}`}>
       <Header title={title} date={date} image={coverImage} content={content} />
-      <div className={`content`} dangerouslySetInnerHTML={{ __html: content }} />
+      <div className={`content ${styles.content}`} dangerouslySetInnerHTML={{ __html: content }} />
     </article>
   );
 };

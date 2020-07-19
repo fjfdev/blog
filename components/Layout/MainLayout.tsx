@@ -11,7 +11,7 @@ type Props = {
 export const MainLayout = ({ children, hasPost }: Props) => {
   const desktopSizes = 'is-8-desktop is-offset-2-desktop';
   const tabletSizes = 'is-10-tablet is-offset-1-tablet';
-  const mobileSizes = 'is-10-mobile is-offset-1-mobile';
+  const mobileSizes = 'is-12-mobile';
   const postBackground = hasPost ? 'has-background-white' : '';
 
   return (
