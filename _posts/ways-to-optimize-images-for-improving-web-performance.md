@@ -18,7 +18,7 @@ There are plenty of tools for that purpose, in my case I recommend [imagemin](ht
 
 It is super easy to use and I have experienced how it reduces image size without a remarkable losing of quality.
 
-## Using `srcset` and `sizes` attributes
+## Using _srcset_ and _sizes_ attributes
 
 Using these two new attributes we can make our images responsive so they can behave differently for different screen sizes.
 
