@@ -13,11 +13,12 @@ const About = () => {
         with skills for jumping from one context to another and be ready for embracing changes when they come.
       </p>
       <p className='content spaced'>
-        I love building software with a devops mindset in a context of innovation, following best practices and taking care about technology.
+        I love building software with a <strong>devops</strong> mindset in a context of innovation, following best practices and taking care about
+        technology.
       </p>
       <p className='content spaced'>
         In this blog, I will write about topics that are interesting to me, so they might be interesting to someone else too. If you want to contact
-        me, please feel free to drop me a line through email or linkedin (see footer links).
+        me, please feel free to drop me a line.
       </p>
 
       <h3 className={`${titlesClassName}`}>Main tech skills</h3>
