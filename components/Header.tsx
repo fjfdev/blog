@@ -10,7 +10,7 @@ export const Header = ({ showAchievements }: Props) => {
   const links = [
     { href: '#about', label: 'About' },
     { href: '#value', label: 'What I bring' },
-    { href: '#stack', label: 'Stack' },
+    { href: '#expertise', label: 'Expertise' },
     ...(showAchievements ? [{ href: '#achievements', label: 'Achievements' }] : []),
     { href: '#process', label: 'How I work' },
   ];

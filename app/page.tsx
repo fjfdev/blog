@@ -1,11 +1,11 @@
 import { About } from '@/components/About';
 import { Achievements } from '@/components/Achievements';
 import { Contact } from '@/components/Contact';
+import { Expertise } from '@/components/Expertise';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { Process } from '@/components/Process';
-import { Stack } from '@/components/Stack';
 import { Value } from '@/components/Value';
 import { profile } from '@/content/profile';
 
@@ -17,7 +17,7 @@ const personSchema = {
   url: profile.siteUrl,
   email: `mailto:${profile.email}`,
   sameAs: [profile.linkedin],
-  knowsAbout: profile.stack.flatMap((group) => group.items.map((item) => item.name)),
+  knowsAbout: profile.expertise.map((area) => area.title),
 };
 
 export default function Home() {
@@ -34,7 +34,7 @@ export default function Home() {
         <Hero />
         <About />
         <Value />
-        <Stack />
+        <Expertise />
         {hasAchievements && <Achievements />}
         <Process />
         <Contact />
