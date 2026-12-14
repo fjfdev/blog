@@ -102,10 +102,6 @@ export const profile = {
             'My first choice for interfaces. I focus on component design that stays readable as the product grows, and on keeping state where it belongs.',
         },
         {
-          name: 'Angular',
-          description: 'Experience with large, structured applications: modules, RxJS and dependency injection in codebases built to last for years.',
-        },
-        {
           name: 'HTML & CSS',
           description: 'The foundation I never skip — semantic markup, accessible defaults and layouts that hold up on any screen.',
         },
@@ -142,10 +138,6 @@ export const profile = {
         {
           name: 'AWS',
           description: 'Deploying and running workloads in the cloud, with cost, security and reliability considered from the start.',
-        },
-        {
-          name: 'Rancher',
-          description: 'Managing containerised services in production: deployments, scaling and keeping environments consistent.',
         },
       ],
     },
