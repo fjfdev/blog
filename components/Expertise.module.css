@@ -57,3 +57,14 @@
     column-gap: 3rem;
   }
 }
+
+/* An odd area out at the end spans both columns instead of sitting alone. */
+@media (min-width: 720px) {
+  .area:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .area:last-child:nth-child(odd) .summary {
+    max-width: 68ch;
+  }
+}

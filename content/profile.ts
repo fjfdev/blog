@@ -110,6 +110,16 @@ export const profile = {
       summary: 'Codebases that teams are still happy to work in years later.',
       skills: ['Automated testing strategy', 'Code review and shared standards', 'Refactoring legacy code safely'],
     },
+    {
+      title: 'AI & agentic development',
+      summary:
+        'I work with AI coding agents every day: they take on well-scoped tasks while I steer the design and review every change, so delivery gets faster without lowering the bar on quality.',
+      skills: [
+        'Agent-assisted development in a reviewed, test-driven workflow',
+        'Giving agents the right context, scope and guardrails',
+        'Helping teams adopt agentic workflows safely and productively',
+      ],
+    },
   ] satisfies Capability[],
 
   // Add achievements here. The section and its menu link appear automatically
