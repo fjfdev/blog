@@ -1,14 +1,10 @@
 // All the copy on the page lives in this file.
 // Edit the text here; the components only take care of layout.
 
-export type Technology = {
-  name: string;
-  description: string;
-};
-
-export type TechGroup = {
+export type Capability = {
   title: string;
-  items: Technology[];
+  summary: string;
+  skills: string[];
 };
 
 export type Achievement = {
@@ -82,79 +78,49 @@ export const profile = {
     },
   ],
 
-  stack: [
+  // Areas of expertise, deliberately described without naming specific tools.
+  expertise: [
     {
-      title: 'Frontend',
-      items: [
-        {
-          name: 'TypeScript',
-          description:
-            "My default language. I use the type system to make intent explicit and refactoring safe — it's documentation that can't go stale.",
-        },
-        {
-          name: 'JavaScript',
-          description:
-            'Where I started and still the backbone of everything I ship for the web. I know its quirks well enough to stay clear of them.',
-        },
-        {
-          name: 'React',
-          description:
-            'My first choice for interfaces. I focus on component design that stays readable as the product grows, and on keeping state where it belongs.',
-        },
-        {
-          name: 'HTML & CSS',
-          description: 'The foundation I never skip — semantic markup, accessible defaults and layouts that hold up on any screen.',
-        },
-      ],
+      title: 'Frontend & user experience',
+      summary: 'Interfaces that are fast, accessible and easy to evolve as the product grows.',
+      skills: ['Component architecture and design systems', 'Responsive, accessible layouts', 'State management and performance tuning'],
     },
     {
-      title: 'Backend & data',
-      items: [
-        {
-          name: 'Node.js',
-          description: 'APIs, background workers and tooling. A great fit for teams that want a single language across the whole stack.',
-        },
-        {
-          name: 'Python',
-          description: 'Automation, scripting and data tasks — what I reach for when something needs to be done quickly and reliably.',
-        },
-        {
-          name: 'PostgreSQL',
-          description: 'My default for relational data: careful schema design, sensible indexes and migrations that never wake anyone up at night.',
-        },
-        {
-          name: 'MongoDB',
-          description: 'For document-shaped data and fast-moving schemas, designed around real access patterns from day one.',
-        },
-      ],
+      title: 'Backend & APIs',
+      summary: 'Services with a clear structure, secure by default and ready to scale.',
+      skills: ['API design and third-party integrations', 'Business logic and background processing', 'Authentication and security good practices'],
     },
     {
-      title: 'Cloud & DevOps',
-      items: [
-        {
-          name: 'Docker',
-          description: 'Every project I work on runs the same way on a laptop as it does in production. Containers are how I get there.',
-        },
-        {
-          name: 'AWS',
-          description: 'Deploying and running workloads in the cloud, with cost, security and reliability considered from the start.',
-        },
-      ],
+      title: 'Data',
+      summary: 'Data models that reflect the business and stay healthy as it grows.',
+      skills: ['Relational and document data modelling', 'Query performance and indexing', 'Safe, repeatable schema migrations'],
     },
     {
-      title: 'Quality & tooling',
-      items: [
-        {
-          name: 'Jest',
-          description: 'Tests are part of the feature, not an afterthought. I write them so the team can ship with confidence.',
-        },
-        {
-          name: 'ESLint & Prettier',
-          description: 'Automated consistency, so code reviews can focus on what really matters: design and behaviour.',
-        },
+      title: 'Cloud & infrastructure',
+      summary: 'Environments that are reproducible, observable and mindful of cost.',
+      skills: ['Containerised, consistent environments', 'Cloud deployment and infrastructure', 'Monitoring, logging and alerting'],
+    },
+    {
+      title: 'Automation & delivery',
+      summary: 'A path from commit to production that is quick, predictable and uneventful.',
+      skills: ['Continuous integration and delivery pipelines', 'Release and environment automation', 'Developer tooling that removes friction'],
+    },
+    {
+      title: 'Quality & maintainability',
+      summary: 'Codebases that teams are still happy to work in years later.',
+      skills: ['Automated testing strategy', 'Code review and shared standards', 'Refactoring legacy code safely'],
+    },
+    {
+      title: 'AI & agentic development',
+      summary:
+        'I work with AI coding agents every day: they take on well-scoped tasks while I steer the design and review every change, so delivery gets faster without lowering the bar on quality.',
+      skills: [
+        'Agent-assisted development in a reviewed, test-driven workflow',
+        'Giving agents the right context, scope and guardrails',
+        'Helping teams adopt agentic workflows safely and productively',
       ],
     },
-  ] satisfies TechGroup[],
+  ] satisfies Capability[],
 
   // Add achievements here. The section and its menu link appear automatically
   // as soon as this list has at least one entry.
