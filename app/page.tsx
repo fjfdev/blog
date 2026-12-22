@@ -6,6 +6,7 @@ import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
 import { Process } from '@/components/Process';
+import { Projects } from '@/components/Projects';
 import { Value } from '@/components/Value';
 import { profile } from '@/content/profile';
 
@@ -35,6 +36,7 @@ export default function Home() {
         <About />
         <Value />
         <Expertise />
+        <Projects />
         {hasAchievements && <Achievements />}
         <Process />
         <Contact />
