@@ -7,6 +7,15 @@ export type Capability = {
   skills: string[];
 };
 
+export type Project = {
+  name: string;
+  tagline: string;
+  description: string;
+  highlights: string[];
+  url: string;
+  image: { src: string; alt: string; width: number; height: number };
+};
+
 export type Achievement = {
   title: string;
   context?: string; // e.g. company, client or year
@@ -121,6 +130,28 @@ export const profile = {
       ],
     },
   ] satisfies Capability[],
+
+  // Products I have built. Screenshots live in public/images/projects.
+  projects: [
+    {
+      name: 'pairdevo',
+      tagline: 'Real-time code sharing, free and without an account.',
+      description:
+        'A collaborative code editor that runs in the browser. Create a project, share the link, and everyone who opens it can edit the same code live. Handy for pair programming, interviews and quick debugging sessions.',
+      highlights: [
+        'Live editing for everyone with the link',
+        'Syntax highlighting for 12 languages',
+        'No sign-up, and projects are deleted after 24 hours',
+      ],
+      url: 'https://www.pairdevo.com',
+      image: {
+        src: '/images/projects/pairdevo.jpg',
+        alt: 'pairdevo home page, with the headline “Share code in real time for free” next to a shared code editor',
+        width: 1024,
+        height: 768,
+      },
+    },
+  ] satisfies Project[],
 
   // Add achievements here. The section and its menu link appear automatically
   // as soon as this list has at least one entry.

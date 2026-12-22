@@ -11,6 +11,7 @@ export const Header = ({ showAchievements }: Props) => {
     { href: '#about', label: 'About' },
     { href: '#value', label: 'What I bring' },
     { href: '#expertise', label: 'Expertise' },
+    { href: '#projects', label: 'Projects' },
     ...(showAchievements ? [{ href: '#achievements', label: 'Achievements' }] : []),
     { href: '#process', label: 'How I work' },
   ];
